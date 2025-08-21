@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box { border: 5px solid black; }
+        #box .item:nth-child(5n+1) { background-color: tomato; }
+        #box .item:nth-child(5n+2) { background-color: orange; }
+        #box .item:nth-child(5n+3) { background-color: gold; }
+        #box .item:nth-child(5n+4) { background-color: yellowgreen; }
+        #box .item:nth-child(5n+5) { background-color: dodgerblue; }
+
+        #box {
+            width: 600px; height: 300px;
+            display: flex;
+
+            /* flex-direction: row; */
+            flex-direction: column;
+            /* flex-direction: row-reverse; */
+            /* flex-wrap: wrap-reverse; */
+            /* justify-content: space-around; */
+            /* justify-content: space-between; */
+            /* justify-content: space-evenly; */
+            align-items: center;
+
+
+
+        }
+
+        /* #box .item {
+            margin-right: 20px;
+        } */
+
+    </style>
+</head>
+<body>
+    <h1>Flex</h1>
+    <div id="box">
+        <div class="item">1. 딸기</div>
+        <div class="item">2. 바나나</div>
+        <div class="item">3. 귤</div>
+        <div class="item">4. 파인애플</div>
+        <div class="item">5. 포도</div>
+
+        
+
+    </div>
+</body>
+</html>

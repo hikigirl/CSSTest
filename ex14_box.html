@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box2 {
+            border-color: black;
+            border-width: 3px;
+            border-style: solid;
+
+        }
+
+        #box1 {
+            /* border-top-color: black;
+            border-top-width: 10px;
+            border-top-style: solid; */
+
+            border-top: 10px solid black;
+
+            border-right-color: red;
+            border-right-width: 20px;
+            border-right-style: dashed;
+
+            border-bottom-color: blue;
+            border-bottom-width: 30px;
+            border-bottom-style: dotted;
+
+            border-left-color: yellow;
+            border-left-width: 40px;
+            border-left-style: double;
+
+        }
+
+        #box3 {
+            border: 10px solid blue;
+
+            /* border-top-color: red;
+            border-right-color: yellow;
+            border-left-color: orange;
+            border-bottom-color: green; */
+
+            /* top - right - left - bottom(top으로 시작해서 시계방향) */
+            /* border-color: red yellow green orange; */
+
+            /* top - right,left - bottom */
+            border-color: red yellow green;
+
+            /* top,bottom - right,left */
+            border-color: red blue;
+
+            /* top,right,bottom,left */
+            border-color: red;
+
+
+        }
+
+        /* h1{
+            border: 1px solid blue;
+        } */
+
+        /* body {
+            border: 10px solid blue;
+        }
+
+        html {
+            border: 10px solid red;
+        }
+
+        head{
+            head태그는 화면에 출력되지 않는 요소(메타데이터들)
+            border: 1px solid green;
+        } */
+
+        .txt {
+            background-color: yellow;
+            border: 1px solid #999;
+        }
+
+        h1 {
+            /* text-decoration: underline; */
+            border-bottom: 1px dashed black;
+        }
+
+
+    </style>
+</head>
+<body>
+    <h1>박스 모델</h1>
+    <!-- div#box$.box{상자$}*3 -->
+    <div id="box1" class="box1">상자1</div>
+    <div id="box2" class="box2">상자2</div>
+    <div id="box3" class="box3">상자3</div>
+    <hr>
+    <input type="text" class="txt"><br>
+    <input type="text" class="txt"><br>
+    <input type="text" class="txt"><br>
+ 
+</body>
+</html>

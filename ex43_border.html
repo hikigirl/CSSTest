@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+
+    <style>
+        body {
+            margin-bottom: 600px;
+        }
+        #box {
+            border: 1px solid black;
+            width: 200px;
+            height: 400px;
+            
+            
+            /* border-radius: 10px; */
+            border-radius: 50%;
+        }
+        #txt1 {
+            background-color: #fff;
+            border: 1px solid #767676;
+            padding: 2px 3px;
+            border-radius: 2.5px;
+        }
+        #dog >img {
+            border-radius: 50%;
+            /* border-radius: 94px; */
+        }
+        /* #dog >img:hover{
+            border-radius: 50%;
+        } */
+
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+
+        
+        .input > span {
+            float: left;
+            border: 1px solid #555;
+            padding: 3px 5px;
+            border-right: 0px;
+            /* background-color: #EDEDED; */
+            border-top-left-radius: 5px;
+            border-bottom-left-radius: 5px;
+        }
+        .input > input[type=text] {
+            float: left;
+            border: 1px solid #555;
+            outline: none;
+            padding: 7.5px;
+            border-top-right-radius: 5px;
+            border-bottom-right-radius: 5px;
+        }
+        .input.red > span {
+            background-color: tomato;
+        }
+        .input.yellow > span {
+            background-color: gold;
+        }
+        .input.blue > span {
+            background-color: cornflowerblue;
+        }
+        .input.black > span {
+            background-color: black;
+            color: white;
+        }
+
+        #txt2 {
+            border: 1px solid #767676;
+            padding: 5px 12px;
+            border-radius: 100px;
+        }
+
+    </style>
+</head>
+<body>
+    <div id="box">
+        홍길동입니다.홍길동입니다.홍길동입니다.홍길동입니다.홍길동입니다.홍길동입니다.홍길동입니다.홍길동입니다.홍길동입니다.홍길동입니다.홍길동입니다.홍길동입니다.홍길동입니다.홍길동입니다.홍길동입니다.홍길동입니다.홍길동입니다. 
+    </div>
+    <hr>
+    <input type="text"><br><br>
+    <input type="text" id="txt1">
+    <hr>   
+    <div id="dog">
+        <img src="images/dog01.jpg" alt="">
+        <img src="images/dog02.jpg" alt="">
+        <img src="images/dog03.jpg" alt="">
+        <img src="images/dog04.jpg" alt="">
+        <img src="images/dog05.jpg" alt="">
+    </div>
+    <hr>
+    <div class="input blue">
+        <span class="material-symbols-outlined">favorite</span>
+        <input type="text">
+    </div>
+    <br><br>
+    <div class="input black">
+        <span class="material-symbols-outlined">delete</span>
+        <input type="text">
+    </div>
+    <br><br>
+    <div class="input red">
+        <span class="material-symbols-outlined">heart_check</span>
+        <input type="text">
+    </div>
+    <br><br>
+    <div class="input yellow">
+        <span class="material-symbols-outlined">heart_check</span>
+        <input type="text">
+    </div>
+
+    <br><br>
+    <input type="text" id="txt2">
+    
+</body>
+</html>

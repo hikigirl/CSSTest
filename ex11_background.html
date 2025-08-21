@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ex11_background</title>
+    <style>
+        /*
+            폼컨트롤
+            -브라우저가 기본적으로 서식 적용(User-Agent)
+            -개발자가 일부 속성 정의 -> 나머지 모든 속성이 기본값으로 변함
+        */
+        #txt-search {
+            /* background-color: aquamarine; */
+            background-image: url(images/hangame.png);
+            background-repeat: no-repeat;
+            background-position: center center;
+        }
+        #txt-search:focus {
+            background-image: url();
+        }
+
+        .data:focus {
+            background: url(images/bullet18.png) no-repeat 97% center;
+        }
+
+        #btn-search {
+            background: url(images/bullet10.png) no-repeat 5% center;
+        }
+
+    </style>
+
+</head>
+<body>
+    <h1>네이버</h1>
+    <form>
+        <input type="text" size="30" id="txt-search">
+    </form>
+    <h2>입력</h2>
+    <form>
+        <input type="text" size="30" class="data"><br>
+        <input type="text" size="30" class="data"><br>
+        <input type="text" size="30" class="data"><br>
+        <input type="text" size="30" class="data"><br>
+        <input type="text" size="30" class="data"><br>
+        <input type="text" size="30" class="data"><br>
+        <input type="text" size="30" class="data"><br>
+        <input type="text" size="30" class="data"><br>
+        <input type="text" size="30" class="data"><br>
+    </form>
+    <hr>
+    <form>
+        <input type="submit" id="btn-search" value="   검색하기"><hr>
+        <input type="submit" value="  검색하기  "><hr>
+        <button><img src="images/bullet10.png" alt=""> 검색하기</button>
+    </form>
+</body>
+</html>

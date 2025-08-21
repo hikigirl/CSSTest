@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        body > div { margin-bottom: 50px; }
+        /* 
+            요소 간의 공백을 제거하기
+            1. html 소스상에서 공백 제거(비추)
+            2. font-size: 0;
+            3. float 사용
+        */
+
+        #list2 {
+            font-size: 0;
+        }
+
+        #list3 > img {
+            float: left;
+        }
+
+    </style>
+</head>
+<body>
+    <!-- 1. html상에서 공백 제거(비추천 XX) -->
+    <div id="list1">
+        <img src="images/rect_icon01.png" alt=""><img src="images/rect_icon02.png" alt=""><img src="images/rect_icon03.png" alt=""><img src="images/rect_icon04.png" alt=""><img src="images/rect_icon05.png" alt="">
+    </div>
+
+    <div id="list2">
+        <img src="images/rect_icon01.png" alt="">
+        <img src="images/rect_icon02.png" alt="">
+        <img src="images/rect_icon03.png" alt="">
+        <img src="images/rect_icon04.png" alt="">
+        <img src="images/rect_icon05.png" alt="">
+    </div>
+    <div id="list3">
+        <img src="images/rect_icon01.png" alt="">
+        <img src="images/rect_icon02.png" alt="">
+        <img src="images/rect_icon03.png" alt="">
+        <img src="images/rect_icon04.png" alt="">
+        <img src="images/rect_icon05.png" alt="">
+        <div style="clear: both;"></div>
+    </div>
+    내용
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body { 
+            margin: 150px; padding: 150px;
+        }
+        #box {
+            border: 10px solid black;
+            width: 200px; height: 200px;
+            background-color: gold;
+            /* transition-property: width, height, font-size; */
+            transition-property: all;
+            transition-duration: 2s;
+        }
+        body {
+            border: 5px solid black;
+        }
+
+        body:hover #box {
+            /* width: 400px; */
+            /* height: 400px; */
+            /* font-size: 2rem; */
+            /* transition-property: width;
+            transition-duration: 1s; */
+            /* font-family: 궁서체; */
+            /* opacity: 0; */
+            /* background-color: cornflowerblue; */
+            /* border-color: 30px; */
+            /* border-radius: 50%; */
+            /* margin-left: 200px; */
+            /* transform: translate(-10px, -10px); */
+            /* box-shadow: 10px 10px 5px #555; */
+            /* transform: scale(-1,1); */
+            transform: rotate(720deg)
+        }
+    </style>
+</head>
+<body>
+    body 영역
+    <div id="box">상자</div>
+</body>
+</html>

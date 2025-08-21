@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+
+        #hbar {
+            background-color: cornflowerblue;
+            width: 200px;
+            height: 10px;
+        }
+        #vbar {
+            background-color: cornflowerblue;
+            width: 10px;
+            height: 100px;
+            position:absolute;
+            left: -2px;
+            top: 18px;
+        }
+        #box {
+            background-color: gold;
+            width: 200px;
+            height: 100px;
+            /* width: 140px;
+            height: 40px; */
+
+            /* 
+            border, width, height, padding, bottom
+            
+            콘텐츠 영역의 크기(O), 객체의 크기(영역)(X)
+            - width, height
+            실제 눈에 보이는 객체의 크기 -> padding, border를 포함한 크기
+            - width+padding+border
+            - height+padding+border
+            */
+            padding: 20px;
+            border: 10px solid black;
+            
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+    <div id="hbar"></div>
+    <div id="vbar"></div>
+    <div id="box">상자</div>
+</body>
+</html>

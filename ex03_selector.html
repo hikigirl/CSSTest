@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ex03_selector.html</title>
+
+    <style>
+        /* 전체 선택자 */
+        /* *{color: blue;} */
+
+        /* 태그 선택자 */
+        /* h1 { color: blue; }
+        div { color: red; }
+        p { color: green; }
+        span { color: rgb(138, 50, 18); }
+        a { color: rgb(99, 134, 0); }
+
+        li { color:blue; } */
+
+        /* 아이디 선택자 */
+        /* div#div1 { color:blueviolet; }
+        div#div2 { color:rgb(21, 129, 201); }
+        #div3 { color:rgb(0, 187, 72); } */
+
+        /* 클래스 선택자 */
+        /* li.item {
+            color: rgb(98, 0, 255);
+        } */
+
+        /* .item {color: rgb(143, 0, 29);} */
+
+        .p1 {
+            color: blue;
+        }
+
+        .p2 {
+            text-decoration: underline;
+        }
+        .p1.p2 {
+            font-size: 2rem;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- ex03_selector.html -->
+    <h1>CSS선택자</h1>
+
+    <div id="div3">div태그입니다.</div>
+    <div id="div1" class="item">div태그입니다.</div>
+    <div id="div2">div태그입니다.</div>
+
+    <p>문단입니다.</p>
+    <span>영역입니다.</span>
+    <a href="https://naver.com">네이버</a>
+
+    <hr>
+    <h2>오늘의 할일</h2>
+    <ul>
+        <li class="item">청소하기</li>
+        <li class="item">빨래하기</li>
+        <li class="item">밥먹기</li>
+    </ul>
+
+    <h2>레포트 정리 목록</h2>
+    <ul>
+        <li>클래스</li>
+        <li>메서드</li>
+        <li>인터페이스</li>
+    </ul>
+
+    <hr>
+    <p class="p1 p2">안녕하세요. 홍길동입니다.</p>
+    <p class="p2">안녕하세요. 아무개입니다.</p>
+    <p class="p2">안녕하세요. 테스트입니다.</p>
+
+
+</body>
+
+</html>

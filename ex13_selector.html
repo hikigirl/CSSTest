@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 선택자가 중복 가능한가?
+            - 가능하다. 다만 비추
+        */
+        /* div {color: blue;}
+        div {background-color: yellow;} */
+
+        /* div {color: blue;}
+        div {color: orange;} */
+
+        /* h1+div#box1.box { color: cadetblue;} */
+        /* div#box1.box { color: aquamarine;} */
+        /* div#box1 { color: purple;} */
+        #box1 {color: orange;}
+        /* div.box{color:green;} 11점 */
+        /* .box { color: aqua; } */
+        /* h1+div {color: pink;} */
+        /* div {color: blue;} */
+        .box.aaa.bbb.ccc.ddd.eee.fff.ggg.hhh.iii.jjj {color:blue;}
+
+
+
+    </style>
+</head>
+<body>
+    <h1>선택자의 특성</h1>
+    <div id="box1" class="box aaa bbb ccc ddd eee fff ggg hhh iii jjj">상자1</div>
+    <div>상자2</div>
+    <div>상자3</div>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box1 {
+            border: 1px solid black;
+            width: 400px; height: 400px;
+            background-image: url(images/wall21.jpg);
+            background-repeat: no-repeat;
+            background-position: center center;
+            /* background-size: 400px 400px; */
+            /* background-size: 100px 100px; */
+
+            /* 종횡비 유지하면서 컨테이너 맞춰 배경 넣기 */
+            /* 1. 긴쪽에 맞출지     -> contain */
+            /* background-size: 400px auto; */
+            /* background-size: contain; */
+            
+            /* 2. 짧은쪽에 맞출지   -> cover */
+            /* background-size: auto 400px; */
+            background-size: cover;
+        }
+
+         #box2 {
+            border: 1px solid black;
+            width: 400px; height: 400px;
+            background-image: 
+            url(images/catty01.png),
+            url(images/catty02.png),
+            url(images/catty03.png),
+            url(images/catty04.png);
+            
+            background-position: left top, right top, right bottom, left bottom;
+
+            background-repeat: no-repeat, repeat-x, repeat-y;
+         }
+         #box3 {
+            border: 1px solid black;
+            width: 700px; height: 400px;
+            /* background: linear-gradient(red, blue); */
+            /* background: linear-gradient(to top right, red, blue); */
+            /* background: linear-gradient(90deg, red, blue); */
+            /* background: linear-gradient(45deg, red, orange, yellow, green, blue, indigo, purple); */
+            background: radial-gradient(circle, red, orange, gold, red);
+         }
+    </style>
+</head>
+<body>
+    <div id="box3"></div>
+</body>
+</html>

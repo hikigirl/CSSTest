@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* p > span { color:blue; } */
+        /* p > span::before {
+            content: '홍길동';
+            color:red;
+        }
+        p > span::after {
+            content: '아무개';
+            color:blue;
+        } */
+
+        /* p > span::before {
+            content: '[';
+            color:red;
+        }
+        p > span::after {
+            content: ']';
+            color:red;
+        } */
+        
+        p > a {
+            color: black;
+            text-decoration: underline 1px dashed black;
+        }
+
+        p > a::before {
+            content: '🌏';
+        }
+
+        #list1 a{
+            color: #333;
+            text-decoration: none;
+            display: block;
+        }
+        #list1 a::before{
+            content: '- ';
+        }
+
+        #list2 div::before{
+            content: '가격: ';
+        }
+        #list2 div::after{
+            content: '원';
+        }
+
+    </style>
+</head>
+<body>
+    
+    <p>Lorem ipsum dolor sit amet consectetur <span>adipisicing</span> elit. Nemo tempora ratione, repudiandae <a href="#!">pariatur</a> asperiores <span>quod</span> aperiam, accusamus vitae beatae officiis voluptatem sunt. <span>Odit</span> iusto, facilis <a href="#!">non</a> porro eaque id eos?</p>
+    <hr>
+    <div id="list1">
+        <a href="#!">네이버</a>
+        <a href="#!">구글</a>
+        <a href="#!">다음</a>
+        <a href="#!">트위터</a>
+        <a href="#!">쿠팡</a>
+    </div>
+    <hr>
+    <div id="list2">
+        <div>2,000</div>
+        <div>5,000</div>
+        <div>6,000</div>
+    </div>
+</body>
+</html>

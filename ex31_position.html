@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+            background-color: #ddd;
+        }
+
+        main {
+            background-color: #fff;
+            width: 800px;
+            /* height: 100%; */
+
+            /* vh: viewport height -> 눈에 보이는 화면을 기준으로 한 상대 단위 */
+            height: 100vh;
+
+            margin: 0 auto;
+            position: relative;
+            left: 0px;
+            top: 0px;
+        }
+        
+        main > header {
+            border-bottom: 1px solid #999;
+            padding: 30px;
+            text-align: center;
+        }
+
+        
+        /* body {
+            border: solid red 5px;
+            height: 100%;
+        }
+        
+        html {
+            border: solid blue 5px;
+            height: 100%;
+        } */
+        
+        main > header > #search{
+            border: 1px solid #999;
+            outline: none;
+            font-size: 1.5rem;
+            padding: 5px;
+            width: 400px;
+        }
+
+        main > section {
+            padding: 0 50px;
+        }
+
+        #list {
+            position: absolute;
+            left: 194px;
+            top: 68px;
+            background-color: #fff;
+            border: 1px solid #999;
+            width: 410px;
+            display: none;
+            text-align: left;
+        }
+
+        #search:focus + #list {
+            display: block;
+        }
+
+        /* 
+            메인 컨테이너(부모=원점역할)
+            - position: relative;
+            - left: 0;
+            - top: 0;
+
+            레이어
+            - position: absolute;
+            - left: 원하는 좌표;
+            - top: 원하는 좌표;
+        */
+
+
+
+    </style>
+</head>
+<body>
+    <main>
+        <header>
+            <input type="text" id="search">
+            
+        </header>
+        <section>
+            <h1>제목입니다</h1>
+            <p>
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nobis voluptatem facilis commodi rem illo, ullam inventore numquam quo unde deserunt a nostrum impedit! Eaque deserunt magni earum non explicabo voluptatum.
+            </p>
+        </section>
+        
+        <div id="list">
+            <div class="item">자바</div>
+            <div class="item">자바설치</div>
+            <div class="item">자바JDK설치</div>
+            <div class="item">자바실행하기</div>
+            <div class="item">자바프로그램구현</div>
+        </div>
+    </main>
+
+    
+
+</body>
+</html>

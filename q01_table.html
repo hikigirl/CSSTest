@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            color: #444444;
+            font-family: Verdana;
+            margin-bottom: 100px;
+        }
+        main {
+            width: 800px;
+            margin: 0px auto;
+        }
+
+        /* 제목 관련 */
+        .title {
+            border-bottom: 1px dashed #999999;
+            font-family: Verdana;
+            font-variant: small-caps;
+            margin-top: 30px;
+        }
+        
+        #title01 {
+            color: cornflowerblue;
+        }
+        #title02 {
+            color: gold;
+        }
+        #title03 {
+            color: #C3E871;
+        }
+        #title04 {
+            color: #C792EA;
+        }
+        #title05 {
+            color: #73B5AF;
+        }
+        #subtitle {
+            float: right;
+            font-size: 1.2rem;
+            margin-top: 13px;
+        }
+
+
+        /* -------------------------------------------------------------------------------- */
+        /* 테이블 공통 내용 */
+        table, th, td {
+            border: 1px solid #cccccc;
+            border-collapse: collapse;            
+        }
+        table {
+            width: 800px;
+        }
+        th, td {
+            font-size: 14px;
+            padding: 5px;
+            text-align: center;
+        }
+        th {
+            background-color: #dddddd;
+        }
+        .col1, .col3 { width: 40px; }
+        .col2 { width: 70px; }
+        .col4 { width: 100px; }
+        .col5 { width: auto; }
+        
+        .cell5 {
+            text-align: left;
+            padding-left: 12px;
+        }
+
+
+
+        /* --------------------------------------------------------------------------- */
+        
+        #tbl03 tr:hover td, .row-colored {
+            background-color: #eeeeee;
+        }
+        
+        #tbl04, #tbl04 tbody, #tbl04 th, #tbl04 td {
+            border-left: 0px;
+            border-right: 0px;
+            
+        }
+
+
+
+        #tbl05 { 
+            border-collapse: separate; 
+            border: 0px;
+        }
+        
+        #tbl05 td, #tbl05 th {
+            border-right: 0px;
+        }
+
+        #tbl05 .cell5, #tbl05 .col5 {
+            border-right: 1px solid #cccccc;
+        }
+
+        
+
+
+    </style>
+</head>
+<body>
+    <main>
+        <h1 class="title"><span id="title01">M</span>ember list <span id="subtitle">Table Design</span></h1>
+        <table id="tbl01">
+            <tr>
+                <th class="col1">No</th>
+                <th class="col2">Name</th>
+                <th class="col3">Age</th>
+                <th class="col4">ID</th>
+                <th class="col5">Description</th>
+            </tr>
+            <!-- tr*10>(td.cell1{$$})+(td.cell2>lorem1)+(td.cell3{2$})+(td.cell4>lorem1)+(td.cell5>lorem5) -->
+            <tr>
+                <td class="cell1">01</td>
+                <td class="cell2">Lorem.</td>
+                <td class="cell3">21</td>
+                <td class="cell4">Lorem.</td>
+                <td class="cell5">Lorem ipsum dolor sit amet.</td>
+            </tr>
+            <tr>
+                <td class="cell1">02</td>
+                <td class="cell2">Velit.</td>
+                <td class="cell3">22</td>
+                <td class="cell4">Aliquam!</td>
+                <td class="cell5">Sint officiis illo similique recusandae!</td>
+            </tr>
+            <tr>
+                <td class="cell1">03</td>
+                <td class="cell2">Maiores.</td>
+                <td class="cell3">23</td>
+                <td class="cell4">Pariatur!</td>
+                <td class="cell5">Voluptatum voluptas voluptatibus veritatis dolores?</td>
+            </tr>
+            <tr>
+                <td class="cell1">04</td>
+                <td class="cell2">Id.</td>
+                <td class="cell3">24</td>
+                <td class="cell4">Ullam.</td>
+                <td class="cell5">Dolorem, id! Numquam, aliquid veritatis?</td>
+            </tr>
+            <tr>
+                <td class="cell1">05</td>
+                <td class="cell2">Voluptas?</td>
+                <td class="cell3">25</td>
+                <td class="cell4">Eligendi!</td>
+                <td class="cell5">Tempore praesentium temporibus eaque cupiditate.</td>
+            </tr>
+            <tr>
+                <td class="cell1">06</td>
+                <td class="cell2">Laudantium?</td>
+                <td class="cell3">26</td>
+                <td class="cell4">Neque!</td>
+                <td class="cell5">Obcaecati incidunt iusto itaque neque.</td>
+            </tr>
+            <tr>
+                <td class="cell1">07</td>
+                <td class="cell2">Architecto.</td>
+                <td class="cell3">27</td>
+                <td class="cell4">Cupiditate.</td>
+                <td class="cell5">Eum enim consequatur quibusdam dignissimos.</td>
+            </tr>
+            <tr>
+                <td class="cell1">08</td>
+                <td class="cell2">Quis.</td>
+                <td class="cell3">28</td>
+                <td class="cell4">Architecto.</td>
+                <td class="cell5">Sunt consequatur facere temporibus beatae.</td>
+            </tr>
+            <tr>
+                <td class="cell1">09</td>
+                <td class="cell2">Porro!</td>
+                <td class="cell3">29</td>
+                <td class="cell4">Odio.</td>
+                <td class="cell5">Officiis quod ab soluta sed.</td>
+            </tr>
+            <tr>
+                <td class="cell1">10</td>
+                <td class="cell2">Ea.</td>
+                <td class="cell3">210</td>
+                <td class="cell4">Dolorum.</td>
+                <td class="cell5">Quo quae nisi architecto labore?</td>
+            </tr>
+        </table>
+
+        <h1 class="title"><span id="title02">M</span>ember list</h1>
+        <table id="tbl02">
+            <tr>
+                <th class="col1">No</th>
+                <th class="col2">Name</th>
+                <th class="col3">Age</th>
+                <th class="col4">ID</th>
+                <th class="col5">Description</th>
+            </tr>
+            <!-- tr*10>(td.cell1{$$})+(td.cell2>lorem1)+(td.cell3{2$})+(td.cell4>lorem1)+(td.cell5>lorem5) -->
+            <tr>
+                <td class="cell1">01</td>
+                <td class="cell2">Lorem.</td>
+                <td class="cell3">21</td>
+                <td class="cell4">Lorem.</td>
+                <td class="cell5">Lorem ipsum dolor sit amet.</td>
+            </tr>
+            <tr class="row-colored">
+                <td class="cell1">02</td>
+                <td class="cell2">Velit.</td>
+                <td class="cell3">22</td>
+                <td class="cell4">Aliquam!</td>
+                <td class="cell5">Sint officiis illo similique recusandae!</td>
+            </tr>
+            <tr>
+                <td class="cell1">03</td>
+                <td class="cell2">Maiores.</td>
+                <td class="cell3">23</td>
+                <td class="cell4">Pariatur!</td>
+                <td class="cell5">Voluptatum voluptas voluptatibus veritatis dolores?</td>
+            </tr>
+            <tr class="row-colored">
+                <td class="cell1">04</td>
+                <td class="cell2">Id.</td>
+                <td class="cell3">24</td>
+                <td class="cell4">Ullam.</td>
+                <td class="cell5">Dolorem, id! Numquam, aliquid veritatis?</td>
+            </tr>
+            <tr>
+                <td class="cell1">05</td>
+                <td class="cell2">Voluptas?</td>
+                <td class="cell3">25</td>
+                <td class="cell4">Eligendi!</td>
+                <td class="cell5">Tempore praesentium temporibus eaque cupiditate.</td>
+            </tr>
+            <tr class="row-colored">
+                <td class="cell1">06</td>
+                <td class="cell2">Laudantium?</td>
+                <td class="cell3">26</td>
+                <td class="cell4">Neque!</td>
+                <td class="cell5">Obcaecati incidunt iusto itaque neque.</td>
+            </tr>
+            <tr>
+                <td class="cell1">07</td>
+                <td class="cell2">Architecto.</td>
+                <td class="cell3">27</td>
+                <td class="cell4">Cupiditate.</td>
+                <td class="cell5">Eum enim consequatur quibusdam dignissimos.</td>
+            </tr>
+            <tr class="row-colored">
+                <td class="cell1">08</td>
+                <td class="cell2">Quis.</td>
+                <td class="cell3">28</td>
+                <td class="cell4">Architecto.</td>
+                <td class="cell5">Sunt consequatur facere temporibus beatae.</td>
+            </tr>
+            <tr>
+                <td class="cell1">09</td>
+                <td class="cell2">Porro!</td>
+                <td class="cell3">29</td>
+                <td class="cell4">Odio.</td>
+                <td class="cell5">Officiis quod ab soluta sed.</td>
+            </tr>
+            <tr class="row-colored">
+                <td class="cell1">10</td>
+                <td class="cell2">Ea.</td>
+                <td class="cell3">210</td>
+                <td class="cell4">Dolorum.</td>
+                <td class="cell5">Quo quae nisi architecto labore?</td>
+            </tr>
+        </table>
+
+        <h1 class="title"><span id="title03">M</span>ember list</h1>
+        <table id="tbl03">
+            <tr>
+                <th class="col1">No</th>
+                <th class="col2">Name</th>
+                <th class="col3">Age</th>
+                <th class="col4">ID</th>
+                <th class="col5">Description</th>
+            </tr>
+            <!-- tr*10>(td.cell1{$$})+(td.cell2>lorem1)+(td.cell3{2$})+(td.cell4>lorem1)+(td.cell5>lorem5) -->
+            <tr>
+                <td class="cell1">01</td>
+                <td class="cell2">Lorem.</td>
+                <td class="cell3">21</td>
+                <td class="cell4">Lorem.</td>
+                <td class="cell5">Lorem ipsum dolor sit amet.</td>
+            </tr>
+            <tr>
+                <td class="cell1">02</td>
+                <td class="cell2">Velit.</td>
+                <td class="cell3">22</td>
+                <td class="cell4">Aliquam!</td>
+                <td class="cell5">Sint officiis illo similique recusandae!</td>
+            </tr>
+            <tr>
+                <td class="cell1">03</td>
+                <td class="cell2">Maiores.</td>
+                <td class="cell3">23</td>
+                <td class="cell4">Pariatur!</td>
+                <td class="cell5">Voluptatum voluptas voluptatibus veritatis dolores?</td>
+            </tr>
+            <tr>
+                <td class="cell1">04</td>
+                <td class="cell2">Id.</td>
+                <td class="cell3">24</td>
+                <td class="cell4">Ullam.</td>
+                <td class="cell5">Dolorem, id! Numquam, aliquid veritatis?</td>
+            </tr>
+            <tr>
+                <td class="cell1">05</td>
+                <td class="cell2">Voluptas?</td>
+                <td class="cell3">25</td>
+                <td class="cell4">Eligendi!</td>
+                <td class="cell5">Tempore praesentium temporibus eaque cupiditate.</td>
+            </tr>
+            <tr>
+                <td class="cell1">06</td>
+                <td class="cell2">Laudantium?</td>
+                <td class="cell3">26</td>
+                <td class="cell4">Neque!</td>
+                <td class="cell5">Obcaecati incidunt iusto itaque neque.</td>
+            </tr>
+            <tr>
+                <td class="cell1">07</td>
+                <td class="cell2">Architecto.</td>
+                <td class="cell3">27</td>
+                <td class="cell4">Cupiditate.</td>
+                <td class="cell5">Eum enim consequatur quibusdam dignissimos.</td>
+            </tr>
+            <tr>
+                <td class="cell1">08</td>
+                <td class="cell2">Quis.</td>
+                <td class="cell3">28</td>
+                <td class="cell4">Architecto.</td>
+                <td class="cell5">Sunt consequatur facere temporibus beatae.</td>
+            </tr>
+            <tr>
+                <td class="cell1">09</td>
+                <td class="cell2">Porro!</td>
+                <td class="cell3">29</td>
+                <td class="cell4">Odio.</td>
+                <td class="cell5">Officiis quod ab soluta sed.</td>
+            </tr>
+            <tr>
+                <td class="cell1">10</td>
+                <td class="cell2">Ea.</td>
+                <td class="cell3">210</td>
+                <td class="cell4">Dolorum.</td>
+                <td class="cell5">Quo quae nisi architecto labore?</td>
+            </tr>
+        </table>
+
+        <h1 class="title"><span id="title04">M</span>ember list</h1>
+        <table id="tbl04">
+            <tr>
+                <th class="col1">No</th>
+                <th class="col2">Name</th>
+                <th class="col3">Age</th>
+                <th class="col4">ID</th>
+                <th class="col5">Description</th>
+            </tr>
+            <!-- tr*10>(td.cell1{$$})+(td.cell2>lorem1)+(td.cell3{2$})+(td.cell4>lorem1)+(td.cell5>lorem5) -->
+            <tr>
+                <td class="cell1">01</td>
+                <td class="cell2">Lorem.</td>
+                <td class="cell3">21</td>
+                <td class="cell4">Lorem.</td>
+                <td class="cell5">Lorem ipsum dolor sit amet.</td>
+            </tr>
+            <tr>
+                <td class="cell1">02</td>
+                <td class="cell2">Velit.</td>
+                <td class="cell3">22</td>
+                <td class="cell4">Aliquam!</td>
+                <td class="cell5">Sint officiis illo similique recusandae!</td>
+            </tr>
+            <tr>
+                <td class="cell1">03</td>
+                <td class="cell2">Maiores.</td>
+                <td class="cell3">23</td>
+                <td class="cell4">Pariatur!</td>
+                <td class="cell5">Voluptatum voluptas voluptatibus veritatis dolores?</td>
+            </tr>
+            <tr>
+                <td class="cell1">04</td>
+                <td class="cell2">Id.</td>
+                <td class="cell3">24</td>
+                <td class="cell4">Ullam.</td>
+                <td class="cell5">Dolorem, id! Numquam, aliquid veritatis?</td>
+            </tr>
+            <tr>
+                <td class="cell1">05</td>
+                <td class="cell2">Voluptas?</td>
+                <td class="cell3">25</td>
+                <td class="cell4">Eligendi!</td>
+                <td class="cell5">Tempore praesentium temporibus eaque cupiditate.</td>
+            </tr>
+            <tr>
+                <td class="cell1">06</td>
+                <td class="cell2">Laudantium?</td>
+                <td class="cell3">26</td>
+                <td class="cell4">Neque!</td>
+                <td class="cell5">Obcaecati incidunt iusto itaque neque.</td>
+            </tr>
+            <tr>
+                <td class="cell1">07</td>
+                <td class="cell2">Architecto.</td>
+                <td class="cell3">27</td>
+                <td class="cell4">Cupiditate.</td>
+                <td class="cell5">Eum enim consequatur quibusdam dignissimos.</td>
+            </tr>
+            <tr>
+                <td class="cell1">08</td>
+                <td class="cell2">Quis.</td>
+                <td class="cell3">28</td>
+                <td class="cell4">Architecto.</td>
+                <td class="cell5">Sunt consequatur facere temporibus beatae.</td>
+            </tr>
+            <tr>
+                <td class="cell1">09</td>
+                <td class="cell2">Porro!</td>
+                <td class="cell3">29</td>
+                <td class="cell4">Odio.</td>
+                <td class="cell5">Officiis quod ab soluta sed.</td>
+            </tr>
+            <tr>
+                <td class="cell1">10</td>
+                <td class="cell2">Ea.</td>
+                <td class="cell3">210</td>
+                <td class="cell4">Dolorum.</td>
+                <td class="cell5">Quo quae nisi architecto labore?</td>
+            </tr>
+        </table>
+
+        <h1 class="title"><span id="title05">M</span>ember list</h1>
+        <table id="tbl05">
+            <tr>
+                <th class="col1">No</th>
+                <th class="col2">Name</th>
+                <th class="col3">Age</th>
+                <th class="col4">ID</th>
+                <th class="col5">Description</th>
+            </tr>
+            <!-- tr*10>(td.cell1{$$})+(td.cell2>lorem1)+(td.cell3{2$})+(td.cell4>lorem1)+(td.cell5>lorem5) -->
+            <tr>
+                <td class="cell1">01</td>
+                <td class="cell2">Lorem.</td>
+                <td class="cell3">21</td>
+                <td class="cell4">Lorem.</td>
+                <td class="cell5">Lorem ipsum dolor sit amet.</td>
+            </tr>
+            <tr>
+                <td class="cell1">02</td>
+                <td class="cell2">Velit.</td>
+                <td class="cell3">22</td>
+                <td class="cell4">Aliquam!</td>
+                <td class="cell5">Sint officiis illo similique recusandae!</td>
+            </tr>
+            <tr>
+                <td class="cell1">03</td>
+                <td class="cell2">Maiores.</td>
+                <td class="cell3">23</td>
+                <td class="cell4">Pariatur!</td>
+                <td class="cell5">Voluptatum voluptas voluptatibus veritatis dolores?</td>
+            </tr>
+            <tr>
+                <td class="cell1">04</td>
+                <td class="cell2">Id.</td>
+                <td class="cell3">24</td>
+                <td class="cell4">Ullam.</td>
+                <td class="cell5">Dolorem, id! Numquam, aliquid veritatis?</td>
+            </tr>
+            <tr>
+                <td class="cell1">05</td>
+                <td class="cell2">Voluptas?</td>
+                <td class="cell3">25</td>
+                <td class="cell4">Eligendi!</td>
+                <td class="cell5">Tempore praesentium temporibus eaque cupiditate.</td>
+            </tr>
+            <tr>
+                <td class="cell1">06</td>
+                <td class="cell2">Laudantium?</td>
+                <td class="cell3">26</td>
+                <td class="cell4">Neque!</td>
+                <td class="cell5">Obcaecati incidunt iusto itaque neque.</td>
+            </tr>
+            <tr>
+                <td class="cell1">07</td>
+                <td class="cell2">Architecto.</td>
+                <td class="cell3">27</td>
+                <td class="cell4">Cupiditate.</td>
+                <td class="cell5">Eum enim consequatur quibusdam dignissimos.</td>
+            </tr>
+            <tr>
+                <td class="cell1">08</td>
+                <td class="cell2">Quis.</td>
+                <td class="cell3">28</td>
+                <td class="cell4">Architecto.</td>
+                <td class="cell5">Sunt consequatur facere temporibus beatae.</td>
+            </tr>
+            <tr>
+                <td class="cell1">09</td>
+                <td class="cell2">Porro!</td>
+                <td class="cell3">29</td>
+                <td class="cell4">Odio.</td>
+                <td class="cell5">Officiis quod ab soluta sed.</td>
+            </tr>
+            <tr>
+                <td class="cell1">10</td>
+                <td class="cell2">Ea.</td>
+                <td class="cell3">210</td>
+                <td class="cell4">Dolorum.</td>
+                <td class="cell5">Quo quae nisi architecto labore?</td>
+            </tr>
+        </table>
+    </main>
+
+</body>
+</html>

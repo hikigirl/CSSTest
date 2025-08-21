@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box{
+            border: 10px solid #000;
+            width: 200px;
+            height: 200px;
+            /* padding: 10px; */
+            margin: 20px;
+            overflow: hidden;
+        }
+        
+        #box > div {
+            border: 10px solid rgb(255, 156, 156);
+            transition: 1s transform;
+        }
+        #box:hover > div {
+            
+            transform: translate(0px, -800px);
+        }
+
+        #item {
+            border: 10px solid #000;
+            width: 250px;
+            height: 188px;
+            overflow: hidden;
+        }
+        #item > img {
+            transition: 1s all;
+            transform: translate(250px, 0px);
+        }
+        #item:hover > img {
+            transform: translate(0px, 0px);
+        }
+    </style>
+</head>
+<body>
+    <div id="box">
+        <div>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ad earum ea eaque alias molestias voluptatum voluptatibus maxime ut facilis, eveniet vel omnis! Aliquam soluta excepturi voluptatem? Sunt quisquam ullam officia aperiam, nihil beatae praesentium doloribus. Amet temporibus dolore dolor cum at? Ipsa sapiente qui, ipsam repellendus expedita autem ut incidunt! Quia similique possimus minima doloribus assumenda tempore voluptas praesentium excepturi perspiciatis in. Fugiat libero repudiandae eligendi mollitia, nisi temporibus ducimus odit recusandae quam tenetur cupiditate eveniet. Exercitationem in illum labore temporibus minus doloribus architecto fugit ad magnam optio molestiae tempora accusantium recusandae similique tenetur ullam voluptatibus, rerum non perspiciatis! Exercitationem.</div>
+    </div>
+    <div id="item">
+        <img src="images/dog01.jpg" alt="">
+    </div>
+
+</body>
+</html>

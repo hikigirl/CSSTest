@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            border: 10px solid rgb(143, 143, 143);
+            padding: 200px;
+        }
+
+        #box {
+            border: 10px solid black;
+            width: 200px; height: 200px;
+            box-sizing: border-box;
+            background-color: lightseagreen;
+            transition: 1.5s all;
+            transform-origin: 200px 200px;
+        }
+        body:hover #box {
+            /* transform: rotate(45deg); */
+            transform:
+                /* rotate(45deg) ; */
+                /* scale(1.5, 1.5); */
+                /* rotate(45deg) translate(100px, 200px); */
+                rotate(45deg) scale(-1, 1);
+            
+        }
+    </style>
+</head>
+<body>
+    <div id="box"></div>
+</body>
+</html>
